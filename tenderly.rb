@@ -5,20 +5,20 @@
 class Tenderly < Formula
   desc "Tenderly helps you observe your contracts in any environment."
   homepage "https://github.com/Tenderly/tenderly-cli"
-  version "1.7.1"
+  version "1.7.4"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Tenderly/tenderly-cli/releases/download/v1.7.1/tenderly_1.7.1_Darwin_arm64.tar.gz"
-      sha256 "8e796ca1465c3f7166eb1aa0c65ebf90c6ac3e055a09182210162e5aca27a20a"
+      url "https://github.com/Tenderly/tenderly-cli/releases/download/v1.7.4/tenderly_1.7.4_Darwin_arm64.tar.gz"
+      sha256 "ec15f2392a951fcf2ed6fc474aa82a8669b7fb43cf0f460b93cb442effbfe9fa"
 
       def install
         bin.install "tenderly"
       end
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Tenderly/tenderly-cli/releases/download/v1.7.1/tenderly_1.7.1_Darwin_amd64.tar.gz"
-      sha256 "cc41b45647c04e243290f9fdf6584c7ccf824af57beadfb4b268c63fb63c5ab6"
+      url "https://github.com/Tenderly/tenderly-cli/releases/download/v1.7.4/tenderly_1.7.4_Darwin_amd64.tar.gz"
+      sha256 "6f23efc3427a2f57751fcab1f502fc1e1ea4d27011e913d60008a69b6ba4eef1"
 
       def install
         bin.install "tenderly"
@@ -28,16 +28,16 @@ class Tenderly < Formula
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Tenderly/tenderly-cli/releases/download/v1.7.1/tenderly_1.7.1_Linux_arm64.tar.gz"
-      sha256 "99fe6008ae5b48b033b2efd7aa31bd267c1751200afcc384c11410189f1240bb"
+      url "https://github.com/Tenderly/tenderly-cli/releases/download/v1.7.4/tenderly_1.7.4_Linux_arm64.tar.gz"
+      sha256 "b4fb8b5d93a0d9c2739d6508f6411090e8b30423c9a5e2d26128df2157c00d7e"
 
       def install
         bin.install "tenderly"
       end
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Tenderly/tenderly-cli/releases/download/v1.7.1/tenderly_1.7.1_Linux_amd64.tar.gz"
-      sha256 "7d9b3bb96d0bd69cca4bb4478965655140ee0e5a7de1df3a4da743dee418902e"
+      url "https://github.com/Tenderly/tenderly-cli/releases/download/v1.7.4/tenderly_1.7.4_Linux_amd64.tar.gz"
+      sha256 "983e85ed9f809877ad7bf634873ab2a7d004badbc2a307968d0f7317d71c08e8"
 
       def install
         bin.install "tenderly"
